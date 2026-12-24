@@ -185,6 +185,7 @@ Back to [TOC](#contents)
 
 - [d6lts: Drupal 6 Long Term Support](https://www.drupal.org/project/d6lts)
 - [d7es: D7 Vendor Extended Support](https://www.drupal.org/project/d7es)
+- [Support dates by release line](https://versiondude.net/support/drupal) - Latest patch, end-of-life date and days left for each release line, from endoflife.date data.
 
 <!--lint disable double-link-->
 Back to [TOC](#contents)
